@@ -406,7 +406,7 @@ export default function Hero({ onViewWork, onContact, onAbout }) {
             }}
           >
             I turn complex problems into products people actually want to use.
-            A decade of experience across research, strategy, and delivery,
+            A decade of experience across research, strategy and delivery,
             building stakeholder alignment and applying AI tooling to sharpen
             the craft.
           </motion.p>
